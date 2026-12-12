@@ -2,7 +2,7 @@ module github.com/taylormonacelli/fulltexas
 
 go 1.26.0
 
-toolchain go1.27.4
+toolchain go1.27.5
 
 require (
 	github.com/google/generative-ai-go v0.20.1
